@@ -1,0 +1,41 @@
+attack,AUC,TPR@1%FPR,TPR@0.1%FPR,max advantage,seed,test acc
+label-only: correct prediction,0.5,0.01,0.001,0.0,0,1.0
+"label-only: word deletion, p=0.1",0.5,0.01,0.001,0.0,0,1.0
+"label-only: word deletion, p=0.2",0.499,0.009980000000000001,0.000998,0.0,0,1.0
+"label-only: word deletion, p=0.3",0.49601399999999995,0.009919517102615695,0.0009919517102615694,0.0020000000000000018,0,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,1,1.0
+"label-only: word deletion, p=0.1",0.499,0.009980000000000001,0.000998,0.0,1,1.0
+"label-only: word deletion, p=0.2",0.499,0.009980000000000001,0.000998,0.0,1,1.0
+"label-only: word deletion, p=0.3",0.497,0.009940000000000001,0.000994,0.0,1,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,2,1.0
+"label-only: word deletion, p=0.1",0.501,0.01002004008016032,0.001002004008016032,0.0020000000000000018,2,1.0
+"label-only: word deletion, p=0.2",0.499,0.009980000000000001,0.000998,0.0,2,1.0
+"label-only: word deletion, p=0.3",0.5030020000000001,0.010060483870967743,0.0010060483870967742,0.006000000000000005,2,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,3,1.0
+"label-only: word deletion, p=0.1",0.5,0.01,0.001,0.0,3,1.0
+"label-only: word deletion, p=0.2",0.499,0.009980000000000001,0.000998,0.0,3,1.0
+"label-only: word deletion, p=0.3",0.498,0.00996,0.000996,0.0,3,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,4,1.0
+"label-only: word deletion, p=0.1",0.5,0.01,0.001,0.0,4,1.0
+"label-only: word deletion, p=0.2",0.498,0.00996,0.000996,0.0,4,1.0
+"label-only: word deletion, p=0.3",0.49800599999999995,0.009959758551307847,0.0009959758551307846,0.0020000000000000018,4,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,5,1.0
+"label-only: word deletion, p=0.1",0.5,0.01,0.001,0.0,5,1.0
+"label-only: word deletion, p=0.2",0.5,0.01,0.001,0.0,5,1.0
+"label-only: word deletion, p=0.3",0.5,0.01,0.001,0.0,5,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,6,1.0
+"label-only: word deletion, p=0.1",0.502,0.010040160642570281,0.0010040160642570282,0.0040000000000000036,6,1.0
+"label-only: word deletion, p=0.2",0.502,0.010040160642570281,0.0010040160642570282,0.0040000000000000036,6,1.0
+"label-only: word deletion, p=0.3",0.5020020000000001,0.010040241448692153,0.0010040241448692154,0.0040000000000000036,6,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,7,1.0
+"label-only: word deletion, p=0.1",0.5,0.01,0.001,0.0,7,1.0
+"label-only: word deletion, p=0.2",0.5,0.01,0.001,0.0,7,1.0
+"label-only: word deletion, p=0.3",0.503994,0.01008080808080808,0.0010080808080808082,0.008000000000000007,7,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,8,1.0
+"label-only: word deletion, p=0.1",0.501,0.01002004008016032,0.001002004008016032,0.0020000000000000018,8,1.0
+"label-only: word deletion, p=0.2",0.501,0.01002004008016032,0.001002004008016032,0.0020000000000000018,8,1.0
+"label-only: word deletion, p=0.3",0.50002,0.01,0.001,0.0040000000000000036,8,1.0
+label-only: correct prediction,0.5,0.01,0.001,0.0,9,1.0
+"label-only: word deletion, p=0.1",0.501,0.01002004008016032,0.001002004008016032,0.0020000000000000018,9,1.0
+"label-only: word deletion, p=0.2",0.505,0.010101010101010102,0.00101010101010101,0.010000000000000009,9,1.0
+"label-only: word deletion, p=0.3",0.502004,0.010040322580645163,0.0010040322580645163,0.0040000000000000036,9,1.0
