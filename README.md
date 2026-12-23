@@ -2,8 +2,6 @@
 
 Can we tell whether an SMS was used to train a spam filter? We attack a small spam filter with several membership inference attacks, then test how well regularisation and differential privacy (DP) protect it.
 
-Project for the course *Privacy-Preserving NLP*, Université Paris Cité, December 2026.
-
 **Authors:** Sara Graça and Tori Baral
 
 ## What we did
@@ -36,18 +34,6 @@ Project for the course *Privacy-Preserving NLP*, Université Paris Cité, Decemb
 - `data/sms/SMSSpamCollection`: the dataset
 - `results/`: saved results (CSV) and figures (PDF)
 
-## How to run
-
-With [pixi](https://pixi.sh) (set up for Windows):
-
-```
-pixi install
-pixi run jupyter lab
-```
-
-Then open the notebook and run all the cells. It loads the saved results from `results/`, so it only takes a few minutes. To recompute an experiment, delete its CSV file first. The neural network (`mlp_seeds.csv`) takes about 2 hours.
-
-If the dataset is not found, the notebook runs on synthetic messages and prints a `SMOKE_TEST` warning. Those numbers are meaningless.
 
 ## Data
 
